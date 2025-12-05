@@ -1,0 +1,41 @@
+/* Section animation: fade + slide up */
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Section itself gets animation when entering viewport */
+.animate-slideUp {
+  animation: slideUp 0.8s ease-out forwards;
+}
+
+/* Animate children with stagger */
+.skills-section > * {
+  opacity: 0; /* start hidden */
+  animation: slideUp 0.8s ease-out forwards;
+}
+
+/* Heading: first child */
+.skills-section > h1 {
+  animation-delay: 0.2s;
+}
+
+/* Carousel: second child */
+.skills-section > div {
+  animation-delay: 0.4s;
+}
+
+/* Optional: smooth transform on hover for carousel items */
+.skills-section .embla__slide > div {
+  transition: transform 0.3s;
+}
+
+.skills-section .embla__slide > div:hover {
+  transform: scale(1.05);
+}

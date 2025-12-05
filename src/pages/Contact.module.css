@@ -1,0 +1,97 @@
+/* Contact.module.css */
+
+/* Section background */
+.contactSection {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #e5e7eb;
+  padding: 4rem 1.5rem;
+  box-sizing: border-box;
+}
+
+/* Heading */
+.contactSection h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* Flex container for side-by-side layout */
+.contactBoxes {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .contactBoxes {
+    flex-direction: row;
+    gap: 2rem;
+  }
+
+  .contactInfoBox,
+  .contactFormBox {
+    flex: 1;
+  }
+}
+
+/* Top box: contact info */
+.contactInfoBox {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Bottom box: form */
+.contactFormBox {
+  background-color: #1f2937;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Form inputs & textarea */
+.contactForm input,
+.contactForm textarea {
+  width: 100%;
+  background: #374151; /* Tailwind gray-700 */
+  color: white;
+  border: 1px solid #4b5563; /* Tailwind gray-600 */
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+}
+
+/* Submit button */
+.contactForm button {
+  background-color: #2563eb;
+  color: white;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.contactForm button:hover {
+  background-color: #1d4ed8; /* darker blue */
+}
+
+/* Animations */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: scale(0.95); }
+  100% { opacity: 1; transform: scale(1); }
+}
+.fadeIn { animation: fadeIn 0.8s ease-out forwards; }
+
+@keyframes slideUp {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.slideUp { animation: slideUp 0.8s ease-out forwards; }
